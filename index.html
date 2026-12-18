@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Rutuja Patil." />
+  <meta name="theme-color" content="#090B16" />
+  <title>Rutuja Patil — Portfolio</title>
+
+  <!-- Fonts: Inter for UI/body, Great Vibes exclusively for intro name animation -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <!-- Devicon for official technology icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="is-loading">
+  <!-- Introductory Loading Animation Overlay -->
+  <div
+    id="intro-overlay"
+    class="intro-overlay"
+    role="status"
+    aria-label="Loading portfolio"
+  >
+    <div class="intro-content">
+      <p class="intro-name" aria-label="Rutuja">Rutuja</p>
+      <span class="intro-line" aria-hidden="true"></span>
+    </div>
+  </div>
+
+  <!-- Skip Link for Accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Primary Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-mark" aria-label="ByRutuja — Home">
+        <span class="brand-text">ByRutuja <span class="brand-dot" aria-hidden="true">✦</span></span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="#home" class="nav-link is-active" data-section="home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a href="#about" class="nav-link" data-section="about">About</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Sections (Phase 1 Structural Containers) -->
+  <main id="main-content" class="site-main">
+    <section id="home" class="section section--home" aria-labelledby="home-heading">
+      <div class="hero-bg" aria-hidden="true">
+        <img
+          src="assets/hero-workspace.jpg"
+          alt=""
+          class="hero-bg-img"
+          loading="eager"
+          decoding="async"
+        />
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <h1 id="home-heading" class="hero-title">
+            Hi, I'm <span class="hero-name">Rutuja Patil</span>.
+          </h1>
+          <p class="hero-role">Data, AI &amp; Business Enthusiast</p>
+          <p class="hero-intro">
+            I'm a final-year Artificial Intelligence and Data Science student
+            interested in exploring the intersection of data, business and
+            technology. I enjoy working with data, discovering meaningful
+            insights and exploring AI/ML solutions to real-world problems.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Explore My Work</a>
+            <a
+              href="assets/Rutuja_Patil_Resume.pdf"
+              class="btn btn-secondary"
+              download="Rutuja_Patil_Resume.pdf"
+            >
+              Download Resume
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section section--projects" aria-labelledby="projects-heading">
+      <div class="container section-container">
+        <div class="section-header section-header--stacked">
+          <div class="section-title-row">
+            <span class="section-eyebrow">02</span>
+            <h2 id="projects-heading" class="section-title">Selected Projects</h2>
+          </div>
+          <p class="section-subtitle">
+            Some of the projects I've worked on, exploring data, AI and
+            technology to solve practical problems.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card">
+            <div class="project-card-top">
+              <span class="project-number">01</span>
+              <!-- Repository not created yet -->
+              <span
+                class="project-github-link is-disabled"
+                aria-disabled="true"
+                title="GitHub repository coming soon"
+              >
+                <svg class="github-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                </svg>
+                <span>Coming Soon</span>
+              </span>
+            </div>
+            <h3 class="project-title">Food Delivery Analytics</h3>
+            <p class="project-description">
+              Analyzed 50,000 food delivery orders using MySQL to identify
+              delivery patterns, investigate delays and understand how factors
+              like traffic, weather, distance and vehicle type influence
+              delivery time.
+            </p>
+            <ul class="project-tags" aria-label="Technologies used">
+              <li class="project-tag">MySQL</li>
+              <li class="project-tag">SQL</li>
+              <li class="project-tag">Data Analysis</li>
+            </ul>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card">
+            <div class="project-card-top">
+              <span class="project-number">02</span>
+              <a
+                href="https://github.com/rutujapatil252-tech/ecommerce-funnel-analysis"
+                class="project-github-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="E-commerce Funnel Analysis GitHub repository"
+                title="View E-commerce Funnel Analysis on GitHub"
+              >
+                <svg class="github-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                </svg>
+                <span>GitHub</span>
+              </a>
+            </div>
+            <h3 class="project-title">E-commerce Funnel Analysis</h3>
+            <p class="project-description">
+              Explored customer behaviour and conversion patterns across an
+              e-commerce funnel, identifying major drop-off points and comparing
+              conversion performance across different customer segments.
+            </p>
+            <ul class="project-tags" aria-label="Technologies used">
+              <li class="project-tag">Python</li>
+              <li class="project-tag">Pandas</li>
+              <li class="project-tag">NumPy</li>
+              <li class="project-tag">SQL</li>
+              <li class="project-tag">Power BI</li>
+            </ul>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card">
+            <div class="project-card-top">
+              <span class="project-number">03</span>
+              <a
+                href="https://github.com/Suyash728/agri-chain"
+                class="project-github-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="AgriChain – AI Trust Layer GitHub repository"
+                title="View AgriChain – AI Trust Layer on GitHub"
+              >
+                <svg class="github-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                </svg>
+                <span>GitHub</span>
+              </a>
+            </div>
+            <h3 class="project-title">AgriChain – AI Trust Layer</h3>
+            <p class="project-description">
+              Developed the AI Trust Layer for a collaborative agricultural
+              supply chain traceability system. It validates IoT sensor data,
+              detects anomalies and helps identify suspicious or unreliable
+              readings before further processing.
+            </p>
+            <ul class="project-tags" aria-label="Technologies used">
+              <li class="project-tag">Python</li>
+              <li class="project-tag">FastAPI</li>
+              <li class="project-tag">Machine Learning</li>
+              <li class="project-tag">IoT</li>
+            </ul>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card">
+            <div class="project-card-top">
+              <span class="project-number">04</span>
+              <a
+                href="https://github.com/rutujapatil252-tech/fake-media-detector"
+                class="project-github-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Fake Media Detector GitHub repository"
+                title="View Fake Media Detector on GitHub"
+              >
+                <svg class="github-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                </svg>
+                <span>GitHub</span>
+              </a>
+            </div>
+            <h3 class="project-title">Fake Media Detector</h3>
+            <p class="project-description">
+              Built a web application that analyses images for potential
+              manipulation using AI-based image detection and digital
+              authenticity checks, including metadata and image analysis.
+            </p>
+            <ul class="project-tags" aria-label="Technologies used">
+              <li class="project-tag">Python</li>
+              <li class="project-tag">FastAPI</li>
+              <li class="project-tag">React</li>
+              <li class="project-tag">Machine Learning</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section section--skills" aria-labelledby="skills-heading">
+      <div class="container section-container">
+        <div class="section-header section-header--stacked">
+          <div class="section-title-row">
+            <span class="section-eyebrow">03</span>
+            <h2 id="skills-heading" class="section-title">Skills &amp; Technologies</h2>
+          </div>
+          <p class="section-subtitle">
+            Tools and technologies I use to explore data, build solutions and
+            work with AI.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Category 1 -->
+          <article class="skill-card">
+            <div class="skill-card-header">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                </svg>
+              </span>
+              <h3 class="skill-card-title">Programming &amp; Query Languages</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <i class="devicon-python-plain colored skill-badge-icon" aria-hidden="true"></i>
+                <span>Python</span>
+              </li>
+              <li class="skill-item">
+                <i class="devicon-azuresqldatabase-plain colored skill-badge-icon" aria-hidden="true"></i>
+                <span>SQL</span>
+              </li>
+              <li class="skill-item">
+                <i class="devicon-html5-plain colored skill-badge-icon" aria-hidden="true"></i>
+                <span>HTML</span>
+              </li>
+              <li class="skill-item">
+                <i class="devicon-css3-plain colored skill-badge-icon" aria-hidden="true"></i>
+                <span>CSS</span>
+              </li>
+              <li class="skill-item">
+                <i class="devicon-javascript-plain colored skill-badge-icon" aria-hidden="true"></i>
+                <span>JavaScript</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Category 2 -->
+          <article class="skill-card">
+            <div class="skill-card-header">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="18" y1="20" x2="18" y2="10" />
+                  <line x1="12" y1="20" x2="12" y2="4" />
+                  <line x1="6" y1="20" x2="6" y2="14" />
+                </svg>
+              </span>
+              <h3 class="skill-card-title">Data Analysis &amp; Visualization</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <i class="devicon-pandas-plain skill-badge-icon skill-badge-icon--light" aria-hidden="true"></i>
+                <span>Pandas</span>
+              </li>
+              <li class="skill-item">
+                <i class="devicon-numpy-plain colored skill-badge-icon" aria-hidden="true"></i>
+                <span>NumPy</span>
+              </li>
+              <li class="skill-item">
+                <svg class="skill-badge-svg" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <rect x="3" y="13" width="4" height="8" rx="1" fill="#F2C811" />
+                  <rect x="10" y="8" width="4" height="13" rx="1" fill="#E6B800" />
+                  <rect x="17" y="3" width="4" height="18" rx="1" fill="#C89B00" />
+                </svg>
+                <span>Power BI</span>
+              </li>
+              <li class="skill-item">
+                <svg class="skill-badge-svg" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="3" fill="#1D6F42" />
+                  <path d="M8 8l8 8M16 8l-8 8" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" />
+                </svg>
+                <span>Excel</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Category 3 -->
+          <article class="skill-card">
+            <div class="skill-card-header">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="3" />
+                  <path d="M12 2v3m0 14v3M4.93 4.93l2.12 2.12m9.9 9.9 2.12 2.12M2 12h3m14 0h3M4.93 19.07l2.12-2.12m9.9-9.9 2.12-2.12" />
+                </svg>
+              </span>
+              <h3 class="skill-card-title">AI &amp; Machine Learning</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <svg class="skill-badge-svg skill-badge-svg--accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="5" cy="7" r="2" />
+                  <circle cx="5" cy="17" r="2" />
+                  <circle cx="12" cy="12" r="2" />
+                  <circle cx="19" cy="7" r="2" />
+                  <circle cx="19" cy="17" r="2" />
+                  <path d="M7 8l3.5 3M7 16l3.5-3M14 11l3-3M14 13l3 3" />
+                </svg>
+                <span>Machine Learning</span>
+              </li>
+              <li class="skill-item">
+                <svg class="skill-badge-svg skill-badge-svg--accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                  <path d="M8 9h8M8 13h5" />
+                </svg>
+                <span>Natural Language Processing (NLP)</span>
+              </li>
+              <li class="skill-item">
+                <svg class="skill-badge-svg skill-badge-svg--accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3l7 4v10l-7 4-7-4V7l7-4z" />
+                  <circle cx="12" cy="12" r="2.5" />
+                </svg>
+                <span>Hugging Face / Pre-trained Models</span>
+              </li>
+              <li class="skill-item">
+                <svg class="skill-badge-svg skill-badge-svg--accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 16l4-5 4 3 4-7 6 9" />
+                  <circle cx="15" cy="7" r="2" />
+                </svg>
+                <span>Anomaly Detection</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Category 4 -->
+          <article class="skill-card">
+            <div class="skill-card-header">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" />
+                  <line x1="8" y1="21" x2="16" y2="21" />
+                  <line x1="12" y1="17" x2="12" y2="21" />
+                </svg>
+              </span>
+              <h3 class="skill-card-title">Tools &amp; Frameworks</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <i class="devicon-mysql-original colored skill-badge-icon" aria-hidden="true"></i>
+                <span>MySQL</span>
+              </li>
+              <li class="skill-item">
+                <i class="devicon-fastapi-plain colored skill-badge-icon" aria-hidden="true"></i>
+                <span>FastAPI</span>
+              </li>
+              <li class="skill-item">
+                <i class="devicon-jupyter-plain colored skill-badge-icon" aria-hidden="true"></i>
+                <span>Jupyter Notebook</span>
+              </li>
+              <li class="skill-item">
+                <i class="devicon-vscode-plain colored skill-badge-icon" aria-hidden="true"></i>
+                <span>Visual Studio Code</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section section--about" aria-labelledby="about-heading">
+      <div class="container section-container">
+        <div class="section-header">
+          <span class="section-eyebrow">04</span>
+          <h2 id="about-heading" class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <!-- Left Column: Introduction, Location & Interests -->
+          <div class="about-main">
+            <div class="about-bio">
+              <p>
+                I'm Rutuja Patil, a final-year Artificial Intelligence and Data
+                Science student with a strong interest in data analytics,
+                business analysis and artificial intelligence.
+              </p>
+              <p>
+                I enjoy exploring datasets, identifying patterns, understanding
+                business problems and discovering how technology can be used to
+                develop meaningful solutions. Through academic and personal
+                projects, I've gained practical exposure to data analysis, SQL,
+                Python, Power BI and machine learning.
+              </p>
+              <p>
+                I'm continuously learning and looking forward to opportunities
+                where I can apply my analytical thinking, technical knowledge
+                and curiosity to real-world challenges.
+              </p>
+            </div>
+
+            <div class="about-location" aria-label="Location">
+              <span class="about-location-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </span>
+              <span class="about-location-text">Dombivli, Thane, India</span>
+            </div>
+
+            <div class="about-interests">
+              <h3 class="about-subheading">Interests</h3>
+              <ul class="interests-list">
+                <li class="interest-item">Data Analytics</li>
+                <li class="interest-item">Business Analysis</li>
+                <li class="interest-item">Artificial Intelligence</li>
+                <li class="interest-item">Machine Learning</li>
+                <li class="interest-item">Data Visualization</li>
+                <li class="interest-item">Continuous Learning</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Right Column: Education -->
+          <div class="about-details">
+            <div class="about-group">
+              <h3 class="about-subheading">Education</h3>
+              <div class="about-cards">
+                <article class="about-card">
+                  <h4 class="about-card-title">
+                    Bachelor of Engineering – Artificial Intelligence and Data Science
+                  </h4>
+                  <p class="about-card-org">
+                    Terna Engineering College, Nerul (Autonomous)
+                  </p>
+                  <p class="about-card-meta">Expected Graduation: 2027</p>
+                </article>
+
+                <article class="about-card">
+                  <h4 class="about-card-title">
+                    Diploma – Artificial Intelligence and Machine Learning
+                  </h4>
+                  <p class="about-card-org">
+                    Father Agnel Polytechnic, Vashi
+                  </p>
+                  <p class="about-card-meta">
+                    2021–2024 <span aria-hidden="true">·</span> Percentage: 87.17%
+                  </p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Social Links Section -->
+    <section class="social-section" aria-label="Social links">
+      <div class="container social-container">
+        <ul class="social-list">
+          <li>
+            <a
+              href="https://github.com/rutujapatil252-tech"
+              class="social-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub profile"
+              title="GitHub profile"
+            >
+              <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+              </svg>
+              <span>GitHub</span>
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.linkedin.com/in/rutuja-patil-6866893a6/"
+              class="social-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn profile"
+              title="LinkedIn profile"
+            >
+              <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </li>
+          <li>
+            <a
+              href="mailto:rutupatil252@gmail.com"
+              class="social-link"
+              aria-label="Send an email to rutupatil252@gmail.com"
+              title="Send an email"
+            >
+              <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+              <span>Email</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-credit">
+        Designed &amp; Built by Rutuja Patil
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <span id="current-year"></span>
+      </p>
+      <a href="#home" class="back-to-top" aria-label="Back to top">
+        <span>Back to top</span>
+        <svg class="back-to-top-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m18 15-6-6-6 6" />
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
